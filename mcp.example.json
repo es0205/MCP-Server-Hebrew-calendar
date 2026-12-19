@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hebrew-calendar": {
+      "command": "C:\\path\\to\\python.exe",
+      "args": ["C:\\path\\to\\hebrew-calendar-mcp\\main.py"]
+    }
+  }
+}

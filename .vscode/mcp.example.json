@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "hebrew-calendar": {
+      "type": "stdio",
+      "command": "C:/path/to/python.exe",
+      "args": ["${workspaceFolder}/main.py"]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Same as pyproject.toml [project.dependencies]; kept for a simple `pip install -r`.
+mcp[cli]>=1.20,<2
+pyluach>=2.2
+pydantic>=2
